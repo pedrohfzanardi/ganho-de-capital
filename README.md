@@ -1,6 +1,6 @@
 # Ganho de Capital
 
-Este repositório contém uma solução para o desafio "Ganho de Capital".
+Este repositório contém uma solução para o desafio "[Ganho de Capital](spec-ptbr.pdf)".
 
 ## Arquivos relevantes
  - [ganho_de_capital.py](ganho_de_capital.py) – módulo que contém a lógica principal do cálculo de imposto sobre ganho de capital.
